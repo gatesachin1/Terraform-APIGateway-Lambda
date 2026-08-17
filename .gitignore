@@ -1,0 +1,25 @@
+# Terraform local state and working directory
+.terraform/
+*.tfstate
+*.tfstate.*
+
+# Saved plan output (binary, environment-specific)
+tfplan
+*.tfplan
+
+# Variable files that may contain secrets/local overrides
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+
+# Lambda build artifacts
+build/
+lambda/node_modules/
+
+# Crash logs
+crash.log
+crash.*.log
+
+# OS/editor cruft
+.DS_Store
+Thumbs.db
